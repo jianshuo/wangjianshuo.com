@@ -1,0 +1,6 @@
+# robots.txt for https://wangjianshuo.com/ (RFC 9309)
+User-agent: *
+Allow: /
+Disallow: /include/
+
+Sitemap: https://wangjianshuo.com/sitemap.xml
