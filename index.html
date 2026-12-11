@@ -3,220 +3,355 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Wangjianshuo's Blog | Events (in Shanghai) that affect my life (and others')</title>
-<meta name="description" content="The home of Wangjianshuo's blog — English and Chinese blogs, photos, family pages and more, since 2002." />
+<title>Jian Shuo Wang 王建硕 · Writing since 2002</title>
+<meta name="description" content="Jian Shuo Wang (王建硕) has been writing in public since September 2002: 3,204 posts on the English blog, 958 on the Chinese blog, and the WeChat account 王建硕 today." />
+<link rel="canonical" href="https://wangjianshuo.com/" />
+<meta property="og:title" content="Jian Shuo Wang 王建硕 · Writing since 2002" />
+<meta property="og:description" content="24 years of writing in public: the English blog, the Chinese blog, and everything in between." />
+<meta property="og:url" content="https://wangjianshuo.com/" />
+<meta property="og:type" content="website" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Jian Shuo Wang","alternateName":"王建硕","url":"https://wangjianshuo.com/","sameAs":["https://home.wangjianshuo.com/","https://home.wangjianshuo.com/cn/"]}
+</script>
 <style>
+  :root {
+    --paper: #ffffff;
+    --ink: #23262b;
+    --muted: #6f747c;
+    --rule: #e4e6e9;
+    --en: #2b5a86;
+    --en-deep: #1c3f60;
+    --cn: #3f7a5e;
+    --cn-deep: #2a5842;
+    --serif: Charter, "Iowan Old Style", "Source Serif Pro", Georgia, "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", serif;
+    --cjk: "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", "STSong", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
-    font-family: Verdana, Arial, sans-serif;
-    font-size: 10pt;
-    color: #000;
-    background-color: #fff;
-    margin: 0 80px;
-    padding: 0;
-  }
-  a { color: #003366; }
-  a:hover { color: #165db5; }
-
-  /* Classic banner, matching jianshuowangstyle.css #banner */
-  #banner {
-    font-family: Georgia, Verdana, Arial, sans-serif;
-    color: #000;
-    font-size: 24px;
-    font-weight: bold;
-    border: 1px solid #CC9900;
-    background: #F0F8FF;
-    padding: 15px;
-    margin: 0 0 10px 0;
-    text-decoration: none;
-  }
-  #banner .description {
-    font-family: Verdana;
-    font-size: 10pt;
-    font-weight: 500;
-    margin-top: 1px;
-  }
-  #banner form { margin: 0; float: right; }
-
-  /* Navigation row, matching the site's text nav */
-  #nav {
-    font-size: 9pt;
-    margin-bottom: 18px;
-    padding-bottom: 6px;
-    border-bottom: 1px solid #d2e4fc;
-  }
-  #nav a { text-decoration: none; }
-  #nav a:hover { text-decoration: underline; }
-
-  h2 {
-    border: 1px solid #CC9900;
-    padding: 3px 3px 3px 10px;
-    background-color: #FFCC66;
-    color: #000;
-    font-weight: bold;
-    font-family: Verdana;
-    font-size: 14pt;
-    margin-top: 28px;
-  }
-
-  .intro { line-height: 1.5; }
-  .intro img {
-    float: right;
-    margin: 0 0 10px 20px;
-    border: 1px solid #87CEEB;
-  }
-
-  /* Section cards, matching .boxblue / h3 */
-  .cards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 10px;
-    clear: both;
-  }
-  .card {
-    border: 1px solid #87CEEB;
-    background-color: #F0F8FF;
-    padding: 10px 14px;
-    width: 30%;
-    min-width: 220px;
-    box-sizing: border-box;
-  }
-  .card h3 {
-    margin: 0 0 6px 0;
-    font-size: 11pt;
-  }
-  .card h3 a { text-decoration: none; }
-  .card p {
     margin: 0;
-    font-size: 9pt;
-    color: #444;
-    line-height: 1.45;
+    overflow-x: hidden;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.6;
+    font-variant-numeric: oldstyle-nums proportional-nums;
   }
+  a { color: inherit; text-decoration-color: #b9bec5; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-color: currentColor; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--en); outline-offset: 3px; border-radius: 2px; }
+  :lang(zh) { font-family: var(--cjk); }
 
-  .footer {
-    margin-top: 40px;
-    padding-top: 10px;
-    border-top: 1px solid #d2e4fc;
-    font-size: 8pt;
-    color: #666;
-    text-align: center;
+  .page { max-width: 1000px; margin: 0 auto; padding: 56px 28px 72px; }
+  .measure { max-width: 640px; }
+
+  /* Masthead */
+  header h1 {
+    margin: 0;
+    font-weight: 400;
+    font-size: clamp(40px, 7vw, 68px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
   }
-  @media (max-width: 640px) {
-    body { margin: 0 12px; }
-    .card { width: 100%; }
-    #banner { font-size: 20px; }
+  header h1 .zh { display: block; font-size: 0.62em; letter-spacing: 0.18em; margin-top: 10px; color: var(--muted); }
+  .lede { margin: 28px 0 0; font-size: 20px; line-height: 1.55; }
+  .lede .en-c { color: var(--en); }
+  .lede .cn-c { color: var(--cn); }
+
+  /* The timeline: one column per year, English ink below, Chinese ink above */
+  .ledger { margin: 56px 0 0; }
+  .bars {
+    display: grid;
+    grid-template-columns: repeat(25, minmax(0, 1fr));
+    gap: 3px;
+    align-items: end;
+    height: 240px;
+    border-bottom: 1px solid var(--ink);
   }
+  .year { display: flex; flex-direction: column-reverse; height: 100%; justify-content: flex-start; position: relative; }
+  .year a { display: block; min-height: 0; transition: background-color .15s; }
+  .year .e { background: var(--en); }
+  .year .c { background: var(--cn); }
+  .year .e:hover, .year .e:focus-visible { background: var(--en-deep); }
+  .year .c:hover, .year .c:focus-visible { background: var(--cn-deep); }
+  .year.empty::after { content: ""; position: absolute; bottom: 0; left: 30%; right: 30%; height: 1px; background: var(--rule); }
+  .years { display: grid; grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 3px; margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .years span { text-align: center; white-space: nowrap; overflow: visible; display: flex; justify-content: center; }
+  .years span:first-child { justify-content: flex-start; }
+  .years span:last-child { justify-content: flex-end; }
+  .years span.minor { visibility: hidden; }
+  .eras { display: grid; grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 3px; margin-top: 18px; font-size: 15px; line-height: 1.35; }
+  .era { border-top: 1px solid var(--rule); padding: 8px 8px 0 0; color: var(--muted); }
+  .era b { display: block; font-weight: 600; color: var(--ink); }
+  .readout { margin: 22px 0 0; min-height: 1.6em; font-size: 16px; color: var(--muted); }
+  .readout strong { color: var(--ink); font-weight: 600; }
+  .key { display: inline-flex; align-items: center; gap: 6px; margin-right: 18px; }
+  .key i { width: 12px; height: 12px; display: inline-block; }
+
+  /* Sections */
+  section { margin-top: 80px; }
+  h2 { font-weight: 400; font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  .sub { margin: 0 0 28px; color: var(--muted); font-size: 16px; }
+
+  /* Milestones: a real sequence, so the years carry it */
+  .milestones { list-style: none; margin: 0; padding: 0; }
+  .milestones li { display: grid; grid-template-columns: 7.5em 1fr; gap: 20px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .milestones li:last-child { border-bottom: 1px solid var(--rule); }
+  .milestones time { color: var(--muted); font-variant-numeric: lining-nums tabular-nums; font-size: 16px; padding-top: 2px; }
+  .milestones .note { display: block; color: var(--muted); font-size: 16px; }
+  .milestones .e-dot, .milestones .c-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 10px; vertical-align: 2px; }
+  .e-dot { background: var(--en); }
+  .c-dot { background: var(--cn); }
+
+  /* The two blogs */
+  .blogs { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .blog h3 { margin: 0; font-weight: 400; font-size: 26px; }
+  .blog h3 a { text-decoration: none; }
+  .blog h3 a:hover { text-decoration: underline; }
+  .blog.en h3 { color: var(--en); }
+  .blog.cn h3 { color: var(--cn); }
+  .blog .span { margin: 2px 0 18px; color: var(--muted); font-size: 16px; }
+  .blog p.desc { margin: 0 0 20px; }
+  .topics { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 28px; font-size: 17px; }
+  .topics li { break-inside: avoid; padding: 3px 0; }
+  .topics small { color: var(--muted); font-size: 14px; margin-left: 4px; font-variant-numeric: lining-nums; }
+  .ways { margin: 22px 0 0; padding: 0; list-style: none; font-size: 16px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+
+  .recent { list-style: none; margin: 0; padding: 0; }
+  .recent li { padding: 6px 0; display: flex; gap: 18px; }
+  .recent time { color: var(--muted); font-size: 15px; flex: none; width: 5.5em; padding-top: 2px; font-variant-numeric: lining-nums tabular-nums; }
+
+  .elsewhere { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 40px; }
+  .elsewhere h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
+  .elsewhere p { margin: 0; color: var(--muted); font-size: 16px; }
+
+  footer { margin-top: 96px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+  footer form { display: flex; gap: 8px; }
+  footer input[type=search] { font: inherit; font-size: 15px; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 3px; width: 13em; }
+  footer button { font: inherit; font-size: 15px; padding: 4px 12px; border: 1px solid var(--rule); background: #fff; border-radius: 3px; cursor: pointer; color: var(--ink); }
+
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .page { padding: 36px 20px 56px; }
+    .bars { height: 180px; gap: 2px; }
+    .years, .eras { gap: 2px; }
+    .years { font-size: 11px; }
+    .years span.mid { visibility: hidden; }
+    .eras { grid-template-columns: 1fr; gap: 0; }
+    .era { grid-column: auto !important; padding: 8px 0; display: flex; gap: 12px; }
+    .era b { min-width: 7.5em; }
+    .blogs, .elsewhere { grid-template-columns: 1fr; gap: 48px; }
+    .elsewhere { gap: 24px; }
+    .milestones li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
+<div class="page">
 
-<!-- Classic banner -->
-<div id="banner">
-  <form method="GET" action="https://www.google.com/search">
-    <input type="text" name="q" size="18" />
-    <input type="submit" value="Search" />
-    <input type="hidden" name="q" value="site:wangjianshuo.com" />
+<header class="measure">
+  <h1>Jian Shuo Wang<span class="zh" lang="zh">王建硕</span></h1>
+  <p class="lede">I have been writing in public since 11 September 2002, when I installed Movable Type on a Windows XP machine in Shanghai and posted the first entry. Since then: <span class="en-c">3,204 posts in English</span>, <span class="cn-c">958 in Chinese</span>, and these days, articles on the WeChat account <span lang="zh">王建硕</span>.</p>
+</header>
+
+<figure class="ledger" aria-labelledby="ledger-caption">
+  <div class="bars" id="bars"></div>
+  <div class="years" id="years" aria-hidden="true"></div>
+  <div class="eras" id="eras"></div>
+  <figcaption class="readout" id="ledger-caption">
+    <span class="key"><i style="background:var(--en)"></i>English blog</span>
+    <span class="key"><i style="background:var(--cn)"></i><span lang="zh">中文博客</span></span>
+    <span id="readout">Posts per year, 2002 to 2026. Select a year to open that year's archive.</span>
+  </figcaption>
+</figure>
+
+<section aria-labelledby="h-milestones">
+  <h2 id="h-milestones">Along the way</h2>
+  <p class="sub">A few entries that mark where things changed.</p>
+  <ol class="milestones">
+    <li><time datetime="2002-09-11">2002-09-11</time><a href="https://home.wangjianshuo.com/20020911_movabletype_successfully_installed_on_windows_xp.htm"><span class="e-dot"></span>MovableType Successfully Installed on Windows XP</a></li>
+    <li><time datetime="2003-04-20">2003-04-20</time><span><a href="https://home.wangjianshuo.com/20030420_339_sars_in_beijing_may_holidy_cancelled.htm"><span class="e-dot"></span>339 SARS in Beijing. May Holiday Cancelled</a><span class="note">49 posts through the SARS spring of 2003.</span></span></li>
+    <li><time datetime="2003-12-27">2003-12-27</time><a href="https://home.wangjianshuo.com/cn/20031227_aeblog.htm" lang="zh"><span class="c-dot"></span>中文Blog开张</a></li>
+    <li><time datetime="2004-02-21">2004-02-21</time><span><a href="https://home.wangjianshuo.com/20040221_pudong_or_puxi.htm"><span class="e-dot"></span>Pudong or Puxi</a><span class="note">2004 was the busiest year: 455 posts in English.</span></span></li>
+    <li><time datetime="2006-06-06">2006-06-06</time><a href="https://home.wangjianshuo.com/20060606_arrived_at_san_jose.htm"><span class="e-dot"></span>Arrived at San Jose</a></li>
+    <li><time datetime="2007-06-10">2007-06-10</time><a href="https://home.wangjianshuo.com/20070610_pictures_of_my_newly-born_baby.htm"><span class="e-dot"></span>Pictures of my Newly-Born Baby</a></li>
+    <li><time datetime="2009-05-10">2009-05-10</time><a href="https://home.wangjianshuo.com/20090510_australia_pavilions_construction_site.htm"><span class="e-dot"></span>Australia Pavilion's Construction Site</a></li>
+    <li><time datetime="2014-10-24">2014-10-24</time><span><a href="https://home.wangjianshuo.com/20141024_ruanyifengs-message.htm"><span class="e-dot"></span>Blog is Dead &ndash; Let's Move On</a><span class="note">The quiet years begin.</span></span></li>
+    <li><time datetime="2020-08-29">2020-08-29</time><span><a href="https://home.wangjianshuo.com/cn/20200829_啥？帆船比风跑得还快？.htm" lang="zh"><span class="c-dot"></span>啥？帆船比风跑得还快？</a><span class="note">Back to writing, this time mostly in Chinese.</span></span></li>
+    <li><time datetime="2023-03-15">2023-03-15</time><a href="https://home.wangjianshuo.com/cn/20230315_智能号-——-ChatGPT-时代的域名系统.htm" lang="zh"><span class="c-dot"></span>智能号 —— ChatGPT 时代的域名系统</a></li>
+    <li><time datetime="2023-09-20">2023-09-20</time><a href="https://home.wangjianshuo.com/20230920_burning-man-is-a-vacation-from-ego.htm"><span class="e-dot"></span>Burning Man is a Vacation from Ego</a></li>
+    <li><time datetime="2024-11-09">2024-11-09</time><a href="https://home.wangjianshuo.com/20241109_yesterday-once-more.htm"><span class="e-dot"></span>Yesterday Once More</a></li>
+    <li><time datetime="2026-06-03">2026-06-03</time><a href="https://home.wangjianshuo.com/cn/20260603_到底该不该用-AI-写文章.htm" lang="zh"><span class="c-dot"></span>到底该不该用 AI 写文章？</a></li>
+  </ol>
+</section>
+
+<section aria-labelledby="h-blogs">
+  <h2 id="h-blogs">The two blogs</h2>
+  <p class="sub">Every post is still online, at its original address.</p>
+  <div class="blogs">
+    <div class="blog en">
+      <h3><a href="https://home.wangjianshuo.com/">English blog</a></h3>
+      <p class="span">2002 to 2024 &nbsp;/&nbsp; 3,204 posts</p>
+      <p class="desc">Life in Shanghai as it changed around me: the city, the metro, the government, the SARS spring, a year in San Jose, and a son growing up.</p>
+      <ul class="topics">
+        <li><a href="https://home.wangjianshuo.com/category/living-in-shanghai/">Living in Shanghai</a><small>46</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/attractions/">Attractions</a><small>70</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/government/">Government</a><small>60</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/west-meets-east/">West Meets East</a><small>41</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/culture/">Culture</a><small>41</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/beijing/">Beijing</a><small>61</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/sars/">SARS</a><small>49</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/san-jose/">San Jose</a><small>70</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/yifan/">Yifan</a><small>76</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/friends/">Friends</a><small>71</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/life/">Life</a><small>75</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/happiness/">Happiness</a><small>35</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/productivity/">Productivity</a><small>40</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/hi-tech-toys/">Hi-Tech Toys</a><small>69</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/blogging/">Blogging</a><small>60</small></li>
+        <li><a href="https://home.wangjianshuo.com/category/news/">News</a><small>94</small></li>
+      </ul>
+      <ul class="ways">
+        <li><a href="https://home.wangjianshuo.com/archive/">Archive by month</a></li>
+        <li><a href="https://home.wangjianshuo.com/category/">All categories</a></li>
+        <li><a href="https://home.wangjianshuo.com/index.xml">RSS</a></li>
+      </ul>
+    </div>
+    <div class="blog cn" lang="zh">
+      <h3><a href="https://home.wangjianshuo.com/cn/">中文博客</a></h3>
+      <p class="span">2003 至 2026 &nbsp;/&nbsp; 958 篇</p>
+      <p class="desc">从 2003 年底开张，写管理、写快乐、写朋友和家人；2020 年以后重新拿起笔，写 AI、写思考的方法。</p>
+      <ul class="topics">
+        <li><a href="https://home.wangjianshuo.com/cn/category/aeec_hidden/">互联网哲学</a><small>50</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/ceaeaec_hidden/">看这个世界</a><small>30</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/cccc/">管理</a><small>30</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/aeae/">关于快乐</a><small>26</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/life_is_fun/">生活的乐趣</a><small>21</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/everything_hidden/">万物皆有终结</a><small>21</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/oh_blog/">写作这件事儿</a><small>16</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/my_cute_friends/">我可爱的朋友们</a><small>15</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/eae_hidden/">聚会</a><small>14</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/art_hidden/">艺术</a><small>13</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/art_of_a_company_hidden/">公司的艺术</a><small>12</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/wendy_my_wife/">Wendy</a><small>9</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/come_and_go/">无常</a><small>7</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/happy_sad_feeling/">如云烟般飘散的情绪</a><small>7</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/googleaece/">代码欣赏</a><small>6</small></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/this_is_shanghai_hidden/">这就是上海</a><small>5</small></li>
+      </ul>
+      <ul class="ways">
+        <li><a href="https://home.wangjianshuo.com/cn/archive/">按月归档</a></li>
+        <li><a href="https://home.wangjianshuo.com/cn/category/">全部分类</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-recent" lang="zh">
+  <h2 id="h-recent">最近写的</h2>
+  <p class="sub">现在每天的文章发在微信公众号「王建硕」，视频在视频号「王建硕」。</p>
+  <ul class="recent">
+    <li><time datetime="2026-06-03">2026-06-03</time><a href="https://home.wangjianshuo.com/cn/20260603_到底该不该用-AI-写文章.htm">到底该不该用 AI 写文章？</a></li>
+    <li><time datetime="2026-06-03">2026-06-03</time><a href="https://home.wangjianshuo.com/cn/20260603_AI-写作让我们失去的-我接受.htm">AI 写作让我们失去的，我接受</a></li>
+    <li><time datetime="2026-05-29">2026-05-29</time><a href="https://home.wangjianshuo.com/cn/20260529_三年之后-回看-2023-年我对-ChatGPT-的判断.htm">三年之后：回看 2023 年我对 ChatGPT 的判断</a></li>
+    <li><time datetime="2026-05-28">2026-05-28</time><a href="https://home.wangjianshuo.com/cn/20260528_这一小段路-可能就是十年.htm">这一小段路，可能就是十年</a></li>
+    <li><time datetime="2026-05-26">2026-05-26</time><a href="https://home.wangjianshuo.com/cn/20260526_AI-时代-学动词-别追名词.htm">AI 时代，学动词，别追名词</a></li>
+  </ul>
+</section>
+
+<section aria-labelledby="h-else">
+  <h2 id="h-else">Elsewhere on this site</h2>
+  <p class="sub">Pages from the early website, kept as they were.</p>
+  <div class="elsewhere">
+    <div><h3><a href="https://home.wangjianshuo.com/about/">About me</a></h3><p>Who I am and how to reach me.</p></div>
+    <div><h3><a href="/personal/index.htm">Family and home</a></h3><p>Family, hobbies, office and home, from the 2000s.</p></div>
+    <div><h3><a href="/about/photos.htm">Photos</a></h3><p>Trips, scenery and family, with <a href="/photo/">dated albums</a>.</p></div>
+    <div><h3><a href="/english-blog-archive.html">Every English post</a></h3><p>One long page listing all 3,204 titles.</p></div>
+    <div><h3><a href="/claire/index.htm">Friends' blogs</a></h3><p>Claire and <a href="/elfe/index.html">Elfe</a>, hosted here since the early days.</p></div>
+    <div><h3><a href="/classic/">The classic homepage</a></h3><p>This page as it looked before December 2026.</p></div>
+  </div>
+</section>
+
+<footer>
+  <span>&copy; 2002&ndash;2026 Jian Shuo Wang <span lang="zh">王建硕</span></span>
+  <form method="GET" action="https://www.google.com/search" role="search">
+    <input type="hidden" name="as_sitesearch" value="wangjianshuo.com" />
+    <input type="search" name="q" aria-label="Search the site" placeholder="Search 24 years of posts" />
+    <button type="submit">Search</button>
   </form>
-  Wangjianshuo's blog<br />
-  <span class="description">Events (in Shanghai) that affect my life (and others')</span>
+</footer>
+
 </div>
 
-<!-- Navigation -->
-<div id="nav">
-  <a href="http://home.wangjianshuo.com/">English Blog</a> |
-  <a href="https://home.wangjianshuo.com/cn/">中文博客</a> |
-  <a href="personal/index.htm">About Me</a> |
-  <a href="about/photos.htm">Photos</a> |
-  <a href="about/links.htm">Directory</a> |
-  <a href="about/faq.htm">FAQ</a> |
-  <a href="about/card.htm">Postcard</a>
-</div>
+<script>
+(function () {
+  // Posts per year, counted from the Hugo sources of home.wangjianshuo.com (content/en, content/cn).
+  var data = [
+    [2002,110,0],[2003,327,14],[2004,455,17],[2005,316,70],[2006,368,56],[2007,389,82],
+    [2008,371,43],[2009,353,32],[2010,272,55],[2011,100,7],[2012,125,53],[2013,12,17],
+    [2014,3,4],[2015,0,3],[2016,0,3],[2017,1,1],[2018,0,0],[2019,0,0],[2020,0,54],
+    [2021,0,78],[2022,0,166],[2023,1,134],[2024,1,1],[2025,0,0],[2026,0,68]
+  ];
+  var eras = [
+    [2002, 2012, "Shanghai, every day", "Nearly one English post a day for ten years."],
+    [2013, 2019, "Quiet", "Building a company; the blog rests."],
+    [2020, 2026, "中文，重新开始", "Writing again, mostly in Chinese."]
+  ];
+  var max = 472;
+  var bars = document.getElementById("bars");
+  var years = document.getElementById("years");
+  var erasEl = document.getElementById("eras");
+  var readout = document.getElementById("readout");
+  var defaultText = readout.textContent;
+  var EN = "https://home.wangjianshuo.com/archive/#y";
+  var CN = "https://home.wangjianshuo.com/cn/archive/#y";
+  var majors = {2002:1, 2026:1}, mids = {2006:1, 2010:1, 2014:1, 2018:1, 2022:1};
 
-<div class="intro">
-  <img src="personal/me/singapore-jianshuo-standard.small.jpg" width="146" height="200" alt="Jian Shuo Wang" />
-  <p>Welcome. I am <strong>Jian Shuo Wang</strong> (王建硕). I started blogging in
-  September 2002 and wrote about one article a day for ten years &mdash; events in
-  Shanghai, China, and everyday life that affect me (and others').</p>
+  function say(y, e, c) {
+    var parts = [];
+    if (e) parts.push(e + " in English");
+    if (c) parts.push(c + " in Chinese");
+    readout.innerHTML = "<strong>" + y + "</strong>: " + (parts.length ? parts.join(", ") : "nothing published");
+  }
 
-  <p>This site collects everything: the English blog, the Chinese blog, photos from
-  the places I've traveled, and pages for my family. Use the sections below to find
-  your way around.</p>
-</div>
+  data.forEach(function (d) {
+    var y = d[0], e = d[1], c = d[2];
+    var col = document.createElement("div");
+    col.className = "year" + (e + c === 0 ? " empty" : "");
+    [[e, "e", EN, "English"], [c, "c", CN, "Chinese"]].forEach(function (s) {
+      if (!s[0]) return;
+      var a = document.createElement("a");
+      a.className = s[1];
+      a.href = s[2] + y;
+      a.style.height = Math.max(s[0] / max * 100, 0.9) + "%";
+      a.setAttribute("aria-label", y + ": " + s[0] + " posts in " + s[3]);
+      a.addEventListener("mouseenter", function () { say(y, e, c); });
+      a.addEventListener("focus", function () { say(y, e, c); });
+      col.appendChild(a);
+    });
+    col.addEventListener("mouseleave", function () { readout.textContent = defaultText; });
+    bars.appendChild(col);
 
-<h2>Blogs</h2>
-<div class="cards">
-  <div class="card">
-    <h3><a href="http://home.wangjianshuo.com/">English Blog</a></h3>
-    <p>The main blog &mdash; one article a day on life in Shanghai and beyond.
-    See the <a href="english-blog-archive.html">full archive</a> of every post.</p>
-  </div>
-  <div class="card">
-    <h3><a href="https://home.wangjianshuo.com/cn/">中文博客</a></h3>
-    <p>The Chinese-language blog &mdash; 王建硕的中文博客。</p>
-  </div>
-  <div class="card">
-    <h3><a href="news/index.htm">News</a></h3>
-    <p>News and notes collected over the years.</p>
-  </div>
-</div>
+    var lab = document.createElement("span");
+    lab.textContent = y;
+    if (!majors[y]) lab.className = mids[y] ? "mid" : "minor";
+    years.appendChild(lab);
+  });
+  bars.addEventListener("focusout", function (ev) {
+    if (!bars.contains(ev.relatedTarget)) readout.textContent = defaultText;
+  });
 
-<h2>Photos</h2>
-<div class="cards">
-  <div class="card">
-    <h3><a href="about/photos.htm">Feature Photos</a></h3>
-    <p>The photo repository &mdash; trips, scenery, family and more, with a site map
-    to every gallery.</p>
-  </div>
-  <div class="card">
-    <h3><a href="photo/">Photo Albums</a></h3>
-    <p>Dated photo albums from Beijing, Shanghai, travels and events.</p>
-  </div>
-  <div class="card">
-    <h3><a href="msn_emotion/index.htm">MSN Emotions</a></h3>
-    <p>The collection of MSN emoticons.</p>
-  </div>
-</div>
-
-<h2>Friends</h2>
-<div class="cards">
-  <div class="card">
-    <h3><a href="claire/index.htm">Claire</a></h3>
-    <p>孤独的人是可耻的 &mdash; Claire's blog.</p>
-  </div>
-  <div class="card">
-    <h3><a href="elfe/index.html">Elfe</a></h3>
-    <p>阳光艾芙 &mdash; Elfe's blog.</p>
-  </div>
-  <div class="card">
-    <h3><a href="personal/index.htm">About Jian Shuo Wang</a></h3>
-    <p>Family, hobbies, office, home and contact.</p>
-  </div>
-</div>
-
-<h2>More</h2>
-<div class="cards">
-  <div class="card">
-    <h3><a href="about/faq.htm">FAQ</a></h3>
-    <p>Frequently asked questions about me and this site.</p>
-  </div>
-  <div class="card">
-    <h3><a href="about/links.htm">Directory / Links</a></h3>
-    <p>A directory of links I've collected.</p>
-  </div>
-  <div class="card">
-    <h3><a href="about/buildwebsite.htm">How This Site Was Built</a></h3>
-    <p>Notes on building and running the website.</p>
-  </div>
-  <div class="card">
-    <h3><a href="about/card.htm">Send a Postcard</a></h3>
-    <p>Send a postcard from the site.</p>
-  </div>
-</div>
-
-<div class="footer">
-  &copy; Jian Shuo Wang (王建硕) &middot; Blogging since 2002 &middot;
-  <a href="http://home.wangjianshuo.com/">home.wangjianshuo.com</a>
-</div>
+  eras.forEach(function (r) {
+    var el = document.createElement("div");
+    el.className = "era";
+    el.style.gridColumn = (r[0] - 2002 + 1) + " / " + (r[1] - 2002 + 2);
+    el.innerHTML = "<b" + (/[一-鿿]/.test(r[2]) ? ' lang="zh"' : "") + ">" + r[2] + "</b>" + r[0] + "\u2013" + r[1] + ". " + r[3];
+    erasEl.appendChild(el);
+  });
+})();
+</script>
 
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "52cd02e5c97e4405acefdb5649f2fae9"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
