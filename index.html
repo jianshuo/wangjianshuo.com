@@ -91,6 +91,7 @@
 
   /* Sections */
   section { margin-top: 80px; }
+  section.first { margin-top: 48px; }
   h2 { font-weight: 400; font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
   .sub { margin: 0 0 28px; color: var(--muted); font-size: 16px; }
 
@@ -127,7 +128,7 @@
   .ticks b:nth-child(2) { left: calc(8 / 25 * 100% + 2%); }
   .ticks b:nth-child(3) { left: calc(18 / 25 * 100% + 2%); }
   .ticks b:nth-child(4) { right: 0; transform: none; }
-  .cgroup { font-weight: 400; font-size: 22px; margin: 36px 0 8px; }
+  .cgroup { font-weight: 400; font-size: 22px; margin: 28px 0 8px; scroll-margin-top: 40px; }
   .cgroup small { font-size: 15px; color: var(--muted); margin-left: 8px; }
   .en-c { color: var(--en); }
   .cn-c { color: var(--cn); }
@@ -180,68 +181,11 @@
   <p class="lede">I have been writing in public since 11 September 2002, when I installed Movable Type on a Windows XP machine in Shanghai and posted the first entry. Since then: <span class="en-c">3,204 posts in English</span>, <span class="cn-c">958 in Chinese</span>, and these days, articles on the WeChat account <span lang="zh">王建硕</span>.</p>
 </header>
 
-<figure class="ledger" aria-labelledby="ledger-caption">
-  <div class="bars" id="bars"></div>
-  <div class="years" id="years" aria-hidden="true"></div>
-  <div class="eras" id="eras"></div>
-  <figcaption class="readout" id="ledger-caption">
-    <span class="key"><i style="background:var(--en)"></i>English blog</span>
-    <span class="key"><i style="background:var(--cn)"></i><span lang="zh">中文博客</span></span>
-    <span id="readout">Posts per year, 2002 to 2026. Select a year to open that year's archive.</span>
-  </figcaption>
-</figure>
-
-<section aria-labelledby="h-milestones">
-  <h2 id="h-milestones">Along the way</h2>
-  <p class="sub">A few entries that mark where things changed.</p>
-  <ol class="milestones">
-    <li><time datetime="2002-09-11">2002-09-11</time><a href="https://home.wangjianshuo.com/20020911_movabletype_successfully_installed_on_windows_xp.htm"><span class="e-dot"></span>MovableType Successfully Installed on Windows XP</a></li>
-    <li><time datetime="2003-04-20">2003-04-20</time><span><a href="https://home.wangjianshuo.com/20030420_339_sars_in_beijing_may_holidy_cancelled.htm"><span class="e-dot"></span>339 SARS in Beijing. May Holiday Cancelled</a><span class="note">49 posts through the SARS spring of 2003.</span></span></li>
-    <li><time datetime="2003-12-27">2003-12-27</time><a href="https://home.wangjianshuo.com/cn/20031227_aeblog.htm" lang="zh"><span class="c-dot"></span>中文Blog开张</a></li>
-    <li><time datetime="2004-02-21">2004-02-21</time><span><a href="https://home.wangjianshuo.com/20040221_pudong_or_puxi.htm"><span class="e-dot"></span>Pudong or Puxi</a><span class="note">2004 was the busiest year: 455 posts in English.</span></span></li>
-    <li><time datetime="2006-06-06">2006-06-06</time><a href="https://home.wangjianshuo.com/20060606_arrived_at_san_jose.htm"><span class="e-dot"></span>Arrived at San Jose</a></li>
-    <li><time datetime="2007-06-10">2007-06-10</time><a href="https://home.wangjianshuo.com/20070610_pictures_of_my_newly-born_baby.htm"><span class="e-dot"></span>Pictures of my Newly-Born Baby</a></li>
-    <li><time datetime="2009-05-10">2009-05-10</time><a href="https://home.wangjianshuo.com/20090510_australia_pavilions_construction_site.htm"><span class="e-dot"></span>Australia Pavilion's Construction Site</a></li>
-    <li><time datetime="2014-10-24">2014-10-24</time><span><a href="https://home.wangjianshuo.com/20141024_ruanyifengs-message.htm"><span class="e-dot"></span>Blog is Dead &ndash; Let's Move On</a><span class="note">The quiet years begin.</span></span></li>
-    <li><time datetime="2020-08-29">2020-08-29</time><span><a href="https://home.wangjianshuo.com/cn/20200829_啥？帆船比风跑得还快？.htm" lang="zh"><span class="c-dot"></span>啥？帆船比风跑得还快？</a><span class="note">Back to writing, this time mostly in Chinese.</span></span></li>
-    <li><time datetime="2023-03-15">2023-03-15</time><a href="https://home.wangjianshuo.com/cn/20230315_智能号-——-ChatGPT-时代的域名系统.htm" lang="zh"><span class="c-dot"></span>智能号 —— ChatGPT 时代的域名系统</a></li>
-    <li><time datetime="2023-09-20">2023-09-20</time><a href="https://home.wangjianshuo.com/20230920_burning-man-is-a-vacation-from-ego.htm"><span class="e-dot"></span>Burning Man is a Vacation from Ego</a></li>
-    <li><time datetime="2024-11-09">2024-11-09</time><a href="https://home.wangjianshuo.com/20241109_yesterday-once-more.htm"><span class="e-dot"></span>Yesterday Once More</a></li>
-    <li><time datetime="2026-06-03">2026-06-03</time><a href="https://home.wangjianshuo.com/cn/20260603_到底该不该用-AI-写文章.htm" lang="zh"><span class="c-dot"></span>到底该不该用 AI 写文章？</a></li>
-  </ol>
-</section>
-
-<section aria-labelledby="h-blogs">
-  <h2 id="h-blogs">The two blogs</h2>
-  <p class="sub">Every post is still online, at its original address.</p>
-  <div class="blogs">
-    <div class="blog en">
-      <h3><a href="https://home.wangjianshuo.com/">English blog</a></h3>
-      <p class="span">2002 to 2024 &nbsp;/&nbsp; 3,204 posts</p>
-      <p class="desc">Life in Shanghai as it changed around me: the city, the metro, the government, the SARS spring, a year in San Jose, and a son growing up.</p>
-      <ul class="ways">
-        <li><a href="https://home.wangjianshuo.com/archive/">Archive by month</a></li>
-        <li><a href="#categories">All categories, by year</a></li>
-        <li><a href="https://home.wangjianshuo.com/index.xml">RSS</a></li>
-      </ul>
-    </div>
-    <div class="blog cn" lang="zh">
-      <h3><a href="https://home.wangjianshuo.com/cn/">中文博客</a></h3>
-      <p class="span">2003 至 2026 &nbsp;/&nbsp; 958 篇</p>
-      <p class="desc">从 2003 年底开张，写管理、写快乐、写朋友和家人；2020 年以后重新拿起笔，写 AI、写思考的方法。</p>
-      <ul class="ways">
-        <li><a href="https://home.wangjianshuo.com/cn/archive/">按月归档</a></li>
-        <li><a href="#categories-cn">全部分类与年份</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="h-cats" id="categories">
+<section aria-labelledby="h-cats" id="categories" class="first">
   <h2 id="h-cats">Every category, over time</h2>
-  <p class="sub">Each row is one category, drawn across the years 2002 to 2026. Darker cells mean more posts that year.</p>
+  <p class="sub">Each row is one category, drawn across the years 2002 to 2026. Darker cells mean more posts that year. Jump to <a href="#categories-en">English</a> or <a href="#categories-cn" lang="zh">中文</a>.</p>
   <div class="axis" aria-hidden="true"><span></span><span class="ticks"><b>2002</b><b>2010</b><b>2020</b><b>2026</b></span><span></span></div>
-  <h3 class="cgroup en-c">English blog <small><span class="ccount" data-sec="en">163</span> categories</small></h3>
+  <h3 class="cgroup en-c" id="categories-en">English blog <small><span class="ccount" data-sec="en">163</span> categories</small></h3>
   <ul class="cats en">
 <!-- cats:en -->
 <li><a href="https://home.wangjianshuo.com/category/news/">News</a><span class="strip" title="2002: 2, 2003: 8, 2004: 8, 2005: 5, 2007: 9, 2008: 37, 2009: 19, 2010: 4, 2011: 2" aria-hidden="true"><i class="l1"></i><i class="l3"></i><i class="l3"></i><i class="l2"></i><i class="l0"></i><i class="l3"></i><i class="l4"></i><i class="l4"></i><i class="l2"></i><i class="l1"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i><i class="l0"></i></span><span class="cmeta">94 &nbsp;2002&ndash;2011</span></li>
@@ -436,6 +380,64 @@
 <!-- /cats:cn -->
   </ul>
 </section>
+
+<figure class="ledger" aria-labelledby="ledger-caption">
+  <div class="bars" id="bars"></div>
+  <div class="years" id="years" aria-hidden="true"></div>
+  <div class="eras" id="eras"></div>
+  <figcaption class="readout" id="ledger-caption">
+    <span class="key"><i style="background:var(--en)"></i>English blog</span>
+    <span class="key"><i style="background:var(--cn)"></i><span lang="zh">中文博客</span></span>
+    <span id="readout">Posts per year, 2002 to 2026. Select a year to open that year's archive.</span>
+  </figcaption>
+</figure>
+
+<section aria-labelledby="h-milestones">
+  <h2 id="h-milestones">Along the way</h2>
+  <p class="sub">A few entries that mark where things changed.</p>
+  <ol class="milestones">
+    <li><time datetime="2002-09-11">2002-09-11</time><a href="https://home.wangjianshuo.com/20020911_movabletype_successfully_installed_on_windows_xp.htm"><span class="e-dot"></span>MovableType Successfully Installed on Windows XP</a></li>
+    <li><time datetime="2003-04-20">2003-04-20</time><span><a href="https://home.wangjianshuo.com/20030420_339_sars_in_beijing_may_holidy_cancelled.htm"><span class="e-dot"></span>339 SARS in Beijing. May Holiday Cancelled</a><span class="note">49 posts through the SARS spring of 2003.</span></span></li>
+    <li><time datetime="2003-12-27">2003-12-27</time><a href="https://home.wangjianshuo.com/cn/20031227_aeblog.htm" lang="zh"><span class="c-dot"></span>中文Blog开张</a></li>
+    <li><time datetime="2004-02-21">2004-02-21</time><span><a href="https://home.wangjianshuo.com/20040221_pudong_or_puxi.htm"><span class="e-dot"></span>Pudong or Puxi</a><span class="note">2004 was the busiest year: 455 posts in English.</span></span></li>
+    <li><time datetime="2006-06-06">2006-06-06</time><a href="https://home.wangjianshuo.com/20060606_arrived_at_san_jose.htm"><span class="e-dot"></span>Arrived at San Jose</a></li>
+    <li><time datetime="2007-06-10">2007-06-10</time><a href="https://home.wangjianshuo.com/20070610_pictures_of_my_newly-born_baby.htm"><span class="e-dot"></span>Pictures of my Newly-Born Baby</a></li>
+    <li><time datetime="2009-05-10">2009-05-10</time><a href="https://home.wangjianshuo.com/20090510_australia_pavilions_construction_site.htm"><span class="e-dot"></span>Australia Pavilion's Construction Site</a></li>
+    <li><time datetime="2014-10-24">2014-10-24</time><span><a href="https://home.wangjianshuo.com/20141024_ruanyifengs-message.htm"><span class="e-dot"></span>Blog is Dead &ndash; Let's Move On</a><span class="note">The quiet years begin.</span></span></li>
+    <li><time datetime="2020-08-29">2020-08-29</time><span><a href="https://home.wangjianshuo.com/cn/20200829_啥？帆船比风跑得还快？.htm" lang="zh"><span class="c-dot"></span>啥？帆船比风跑得还快？</a><span class="note">Back to writing, this time mostly in Chinese.</span></span></li>
+    <li><time datetime="2023-03-15">2023-03-15</time><a href="https://home.wangjianshuo.com/cn/20230315_智能号-——-ChatGPT-时代的域名系统.htm" lang="zh"><span class="c-dot"></span>智能号 —— ChatGPT 时代的域名系统</a></li>
+    <li><time datetime="2023-09-20">2023-09-20</time><a href="https://home.wangjianshuo.com/20230920_burning-man-is-a-vacation-from-ego.htm"><span class="e-dot"></span>Burning Man is a Vacation from Ego</a></li>
+    <li><time datetime="2024-11-09">2024-11-09</time><a href="https://home.wangjianshuo.com/20241109_yesterday-once-more.htm"><span class="e-dot"></span>Yesterday Once More</a></li>
+    <li><time datetime="2026-06-03">2026-06-03</time><a href="https://home.wangjianshuo.com/cn/20260603_到底该不该用-AI-写文章.htm" lang="zh"><span class="c-dot"></span>到底该不该用 AI 写文章？</a></li>
+  </ol>
+</section>
+
+<section aria-labelledby="h-blogs">
+  <h2 id="h-blogs">The two blogs</h2>
+  <p class="sub">Every post is still online, at its original address.</p>
+  <div class="blogs">
+    <div class="blog en">
+      <h3><a href="https://home.wangjianshuo.com/">English blog</a></h3>
+      <p class="span">2002 to 2024 &nbsp;/&nbsp; 3,204 posts</p>
+      <p class="desc">Life in Shanghai as it changed around me: the city, the metro, the government, the SARS spring, a year in San Jose, and a son growing up.</p>
+      <ul class="ways">
+        <li><a href="https://home.wangjianshuo.com/archive/">Archive by month</a></li>
+        <li><a href="#categories">All categories, by year</a></li>
+        <li><a href="https://home.wangjianshuo.com/index.xml">RSS</a></li>
+      </ul>
+    </div>
+    <div class="blog cn" lang="zh">
+      <h3><a href="https://home.wangjianshuo.com/cn/">中文博客</a></h3>
+      <p class="span">2003 至 2026 &nbsp;/&nbsp; 958 篇</p>
+      <p class="desc">从 2003 年底开张，写管理、写快乐、写朋友和家人；2020 年以后重新拿起笔，写 AI、写思考的方法。</p>
+      <ul class="ways">
+        <li><a href="https://home.wangjianshuo.com/cn/archive/">按月归档</a></li>
+        <li><a href="#categories-cn">全部分类与年份</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 
 <section aria-labelledby="h-recent" lang="zh">
   <h2 id="h-recent">最近写的</h2>
