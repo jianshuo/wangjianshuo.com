@@ -122,9 +122,6 @@
   .recent li { padding: 6px 0; display: flex; gap: 18px; }
   .recent time { color: var(--muted); font-size: 15px; flex: none; width: 5.5em; padding-top: 2px; font-variant-numeric: lining-nums tabular-nums; }
 
-  .elsewhere { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 40px; }
-  .elsewhere h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
-  .elsewhere p { margin: 0; color: var(--muted); font-size: 16px; }
 
   footer { margin-top: 96px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
   footer form { display: flex; gap: 8px; }
@@ -141,8 +138,7 @@
     .eras { grid-template-columns: 1fr; gap: 0; }
     .era { grid-column: auto !important; padding: 8px 0; display: flex; gap: 12px; }
     .era b { min-width: 7.5em; }
-    .blogs, .elsewhere { grid-template-columns: 1fr; gap: 48px; }
-    .elsewhere { gap: 24px; }
+    .blogs { grid-template-columns: 1fr; gap: 48px; }
     .milestones li { grid-template-columns: 1fr; gap: 2px; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -262,16 +258,8 @@
 </section>
 
 <section aria-labelledby="h-else">
-  <h2 id="h-else">Elsewhere on this site</h2>
-  <p class="sub">Pages from the early website, kept as they were.</p>
-  <div class="elsewhere">
-    <div><h3><a href="https://home.wangjianshuo.com/about/">About me</a></h3><p>Who I am and how to reach me.</p></div>
-    <div><h3><a href="/personal/index.htm">Family and home</a></h3><p>Family, hobbies, office and home, from the 2000s.</p></div>
-    <div><h3><a href="/about/photos.htm">Photos</a></h3><p>Trips, scenery and family, with <a href="/photo/">dated albums</a>.</p></div>
-    <div><h3><a href="/english-blog-archive.html">Every English post</a></h3><p>One long page listing all 3,204 titles.</p></div>
-    <div><h3><a href="/claire/index.htm">Friends' blogs</a></h3><p>Claire and <a href="/elfe/index.html">Elfe</a>, hosted here since the early days.</p></div>
-    <div><h3><a href="/classic/">The classic homepage</a></h3><p>This page as it looked before December 2026.</p></div>
-  </div>
+  <h2 id="h-else">The early website</h2>
+  <p class="sub">Photos, family pages and friends' blogs from the 2000s are on <a href="/classic/">the classic homepage</a>.</p>
 </section>
 
 <footer>
