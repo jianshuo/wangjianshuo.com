@@ -40,6 +40,23 @@ def collect(sec):
     rows.sort(key=lambda r: (r["slug"] == "uncategorized", r["first"], -r["n"]))
     return rows
 
+def collect_tags(sec):
+    years = collections.defaultdict(collections.Counter)
+    for f in glob.glob(f"{HOME}/content/{sec}/*.md"):
+        fm = front(f)
+        y = int(field(fm, "date")[:4])
+        m = re.search(r"^tags:\s*\[(.*?)\]", fm, re.M)
+        for t in re.findall(r'"([^"]+)"', m.group(1) if m else ""):
+            years[t][y] += 1
+    rows = []
+    for t, c in years.items():
+        ys = sorted(c)
+        slug = re.sub(r"\s+", "-", t.strip().lower())
+        rows.append(dict(slug=slug, title=t, url=f"/tags/{slug}/", n=sum(c.values()),
+                         first=ys[0], last=ys[-1], c=c))
+    rows.sort(key=lambda r: (r["first"], -r["n"]))
+    return rows
+
 def level(n):
     return 0 if n == 0 else 1 if n <= 2 else 2 if n <= 6 else 3 if n <= 15 else 4
 
@@ -62,4 +79,9 @@ for sec in ("en", "cn"):
                lambda m: m.group(1) + "\n" + render(sec, rows) + "\n" + m.group(2), s, flags=re.S)
     s = re.sub(rf'(<span class="ccount" data-sec="{sec}">)\d*(</span>)', rf"\g<1>{len(rows)}\g<2>", s)
     print(sec, len(rows), "categories")
+rows = collect_tags("cn")
+s = re.sub(r"(<!-- tags:cn -->).*?(<!-- /tags:cn -->)",
+           lambda m: m.group(1) + "\n" + render("cn", rows) + "\n" + m.group(2), s, flags=re.S)
+s = re.sub(r'(<span class="ccount" data-sec="cn-tags">)\d*(</span>)', rf"\g<1>{len(rows)}\g<2>", s)
+print("cn tags", len(rows))
 open(INDEX, "w", encoding="utf-8").write(s)
